@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     depth: 0,
     where: { _status: { equals: 'published' } },
   })
-  const pages = ['/', '/about', '/programs', '/wundia', '/blog', '/support']
+  const pages = ['/', '/about', '/programs', '/wundia', '/blog', '/gallery', '/support']
   if (!docs.some(({ legacyPath }) => legacyPath === outreach.href)) pages.push(outreach.href)
   return [
     ...pages.map((path) => ({

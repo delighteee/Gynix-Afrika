@@ -118,7 +118,10 @@ export default function Home() {
       </section>
 
       <section className="section shell" aria-labelledby="landing-field-title">
-        <h2 id="landing-field-title" className="landing-section-heading">From the field</h2>
+        <div className="landing-section-heading">
+          <h2 id="landing-field-title">From the field</h2>
+          <Action href="/gallery" variant="outline">View more photos</Action>
+        </div>
         <div className="landing-field-photos">
           {landingFieldPhotos.map(({ src, alt }) => (
             <LegacyPhoto key={src} src={src} alt={alt} sizes="(max-width: 760px) 50vw, 25vw" />

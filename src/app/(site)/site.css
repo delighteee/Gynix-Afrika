@@ -135,6 +135,16 @@ button { cursor: pointer; }
 .landing-section-heading .action { flex-shrink: 0; }
 .landing-field-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; }
 .landing-field-photos img { width: 100%; aspect-ratio: 1.25; height: auto; object-fit: cover; border-radius: .5rem; }
+.photo-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.5rem 1rem; }
+.photo-gallery-trigger { display: block; width: 100%; overflow: hidden; border-radius: .5rem; }
+.photo-gallery-trigger img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: cover; }
+.photo-gallery li > p { margin-top: .45rem; color: var(--muted); }
+.photo-gallery-overlay { position: fixed; inset: 0; z-index: 10; background: #1e100be8; }
+.photo-gallery-dialog { position: fixed; z-index: 11; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: min(calc(100% - 2rem), 1100px); max-height: calc(100dvh - 2rem); overflow: auto; padding: .75rem; background: var(--paper); border-radius: .5rem; }
+.photo-gallery-dialog header { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .5rem; }
+.photo-gallery-dialog header h2 { font: 700 1rem/1.35 var(--body); letter-spacing: 0; }
+.photo-gallery-dialog img { width: 100%; height: auto; max-height: calc(100dvh - 8rem); object-fit: contain; }
+.photo-gallery-close { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: var(--wash); }
 .faq-section { display: grid; grid-template-columns: .78fr 1.22fr; gap: clamp(1.2rem, 6vw, 6rem); }
 .faq-section { padding: clamp(1.25rem, 4vw, 3.5rem); border-radius: .5rem; color: var(--paper); background: var(--ink) url('/images/legacy/landing/faq-background.png') center / cover no-repeat; }
 .faq-section .faq, .faq-section .faq-item { border-color: #fff8ef55; }
