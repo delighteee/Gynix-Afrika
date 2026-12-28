@@ -1,0 +1,187 @@
+{
+  "branding": {
+    "headerLogo": "/images/legacy/header-logo.png",
+    "footerLogo": "/images/legacy/footer-logo.png",
+    "icon": "/images/legacy/site-icon.png",
+    "social": {
+      "home": "/images/legacy/home-social.png",
+      "about": "/images/legacy/home-social.png",
+      "programs": "/images/legacy/home-outreach-2.jpg",
+      "wundia": "/images/legacy/home-social.png",
+      "support": "/images/legacy/home-social.png",
+      "blog": "/images/legacy/home-social.png"
+    }
+  },
+  "home": {
+    "hero": {
+      "kicker": "Welcome to Gynix Afrika",
+      "title": "Empowering African women through innovative health solutions",
+      "description": "We are dedicated to improving women's health in Africa through local solutions and partnerships with healthcare providers and stakeholders. We are making a significant impact on the health outcomes of women across the continent.",
+      "images": [
+        "/images/legacy/home-outreach-1.jpg",
+        "/images/legacy/home-outreach-2.jpg",
+        "/images/legacy/home-outreach-3.jpg",
+        "/images/legacy/home-outreach-4.jpg",
+        "/images/legacy/home-outreach-5.jpg",
+        "/images/legacy/home-outreach-6.jpg"
+      ]
+    },
+    "burden": {
+      "copy": [
+        "The burden",
+        "Challenging the Status Quo",
+        "According to the World Health Organization, Sub-Saharan Africa, accounts for 68% of global maternal mortality rates. In Nigeria, the lifetime risk of a woman dying during pregnancy, childbirth, postpartum or post-abortion is 1 in 22, compared to a lifetime risk of 1 in 4900 in developed counties. Among the myriad challenges confronting women's health — across different age groups in Africa are non-communicable diseases like breast and cervical cancer, heart disease, chronic obstructive airway disease,diabetes HIV/AIDS & tuberculosis..."
+      ],
+      "image": "/images/legacy/home-burden.png"
+    },
+    "mission": [
+      "Why we exist!",
+      "Innovative solutions for women's health",
+      "Our Mission",
+      "Gynix Afrika aims to improve the health and well-being of women in Africa by providing innovative solutions to their unique health challenges. Through our programs and partnerships, we empower women with knowledge, resources, and access to high-quality healthcare, and work towards a future where every African woman can live a healthy, fulfilled life.",
+      "Our Vision",
+      "At Gynix Afrika, we envision a future where African women are roundly and adequately health educated, such that they fully know and own their bodies and health, and are able to access quality healthcare promptly, while living their best lives in health."
+    ],
+    "pillars": [
+      "Our Solutions",
+      "Our solutions are founded on three pillars",
+      "Health Education",
+      "The organization's foremost and grand pillar is health education. We believe achieving societal change starts with the transformation of individual minds that make up society. We use popular and widespread means, including radio programs, health education outreaches, and The Gynix Girls' Club, to teach health information to all women irrespective of class or age group.",
+      "Disease Prevention Through Health Screening",
+      "We are looking to drastically reduce the spate of deaths from preventable causes affecting our women. Through strategic campaigns like: mass screening and testing for HPV to prevent cervical cancer, breast cancer screening, NCDs screening, STIs screening, antenatal outreach, preconceptional care outreach. We refer as appropriate to health facilities for continued management and follow up.",
+      "Facilitating Access to Health Care",
+      "The third pillar, facilitating access to quality healthcare, aims to improve access to expert care through a women's health app, antenatal app, and a 24/7 toll-free helpline."
+    ],
+    "wundia": {
+      "copy": [
+        "Our Projects",
+        "Health Education",
+        "Wundia",
+        "Radio Show",
+        "Wundia is our Flagship indigenous women health radio show in Yoruba language. It has fast become a most viable and effective medium of bringing relatable health information on general women health, to the massive populace of women in the cities, towns, villages, and indeed the unreached interiors across the vast woodlands of South western, Nigeria, and beyond.",
+        "Aired across selected radio stations in major cities.",
+        "We’ve been bringing fresh topics of discourse critical to women health every week, in the most digestible bits of vital information."
+      ],
+      "image": "/images/legacy/home-wundia.png"
+    },
+    "support": "Join us in improving women's health and quality of life. Gynix Afrika - making a difference, one woman at a time."
+  },
+  "about": {
+    "intro": [
+      "About us",
+      "We are a non-governmental organization based in Africa focused on using health education, interventions, and promotion to influence societal attitudes towards women's health and facilitate their access to quality healthcare."
+    ],
+    "burden": {
+      "copy": [
+        "The burden",
+        "According to the World Health Organization, Sub-Saharan Africa, accounts for 68% of global maternal mortality rates. In Nigeria, the lifetime risk of a woman dying during pregnancy, childbirth, postpartum or post-abortion is 1 in 22, compared to a lifetime risk of 1 in 4900 in developed counties. Among the myriad challenges confronting women's health — across different age groups in Africa are non-communicable diseases like breast and cervical cancer(cervical cancer topping the chart), heart disease, chronic obstructive airway disease and diabetes; HIV/AIDS & tuberculosis. Adolescent pregnancies and substance abuse, malnutrition & anaemia, mental health challenges like depression and suicide, and gender based violence. Experts and policy makers have attributed the preponderance of these problems to women economic disempowerment, inequality in access to health services, and the poor quality of health care delivery in existing facilities, coupled with lack of sound health information."
+      ],
+      "image": "/images/legacy/home-burden.png"
+    },
+    "impact": [
+      "2+",
+      "YEARS OF EXISTENCE",
+      "10,000+",
+      "WOMEN REACHED",
+      "20+",
+      "TEAM MEMBERS"
+    ],
+    "impactImages": [
+      "/images/legacy/about-community-1.png",
+      "/images/legacy/about-community-2.png",
+      "/images/legacy/about-community-3.png",
+      "/images/legacy/about-community-4.png"
+    ],
+    "founder": {
+      "title": "From our founder",
+      "quote": "\"I founded Gynix Afrika with a vision to empower women and improve their health outcomes in Africa. Through our innovative solutions and partnerships, we are committed to breaking barriers and providing access to quality reproductive and maternal health care, adolescent health education and many more. We believe that when women are healthy and empowered, families, communities, and entire nations thrive.\"",
+      "attribution": "— Dr Godwin Oyewumi",
+      "image": "/images/legacy/founder.png"
+    }
+  },
+  "programs": {
+    "copy": [
+      "Adolescent Girls’ Health",
+      "The African girl child has a myriad challenges confronting her health, well being and the realization of her innate potentials. At GYNIX AFRIKA, the girl child sits at the very heart of our mission. We are on a crusade to rural and urban communities alike, seeking to bring as many girls as possible to rise se above all limitations, and become the stars they were born to be. Our Projects include:",
+      "Maternal Health",
+      "With 1 in 22 women in Africa at risk of dying from pregnancy and childbirth related complications, we’ve taken up the mission to facilitate programs and activities that will squarely address the major causes of maternal morbidity and mortality in our environment. Our strategies include antenatal health education and screening outreaches, facilitating access to skilled birth attendants, training health workers and allied medical staff, among many others. Our projects include:",
+      "General Women’s Health",
+      "Many women in Africa continue to die yearly from : Gender based violence, cancers of the breast, cervix and ovaries, HIV/AIDs, Non communicable diseases among many others. Ignorance and a lack of access to prompt diagnosis have made the scourge of these diseases to go unchecked. Through evidence-based interventions in health education, screening and an efficient referral system, we are tackling the ravaging menace of deaths related to these diseases. Our Projects include:",
+      "Health Education",
+      "Health education is our major strategic approach to combating the crass ignorance and poor health seeking behavior among women in Africa. At GYNIX AFRIKA, we believe bringing health promotion and education to all women in their own language and locality, will in no small measure effectively bring their health status and well being to a much better place. We have among others the following projects:"
+    ],
+    "images": [
+      "/images/legacy/program-1.jpg",
+      "/images/legacy/program-2.webp",
+      "/images/legacy/program-3.webp",
+      "/images/legacy/program-4.jpg"
+    ]
+  },
+  "wundia": {
+    "intro": [
+      "RADIO SHOW",
+      "Wundia",
+      "From our general health women program, to a radio program targeted at women, and a short documentaries that tells stories of African women and their many challenges, we bring health information directly to the doorsteps of many homes and individuals, in their own language."
+    ],
+    "story": [
+      "Wundia —loosely translates as ‘young woman’, is our Flagship indigenous Women health radio show in Yoruba language. It has fast become a most viable and effective medium of bringing relatable health information on general women health, to the massive populace of women in the cities, towns, villages, and indeed the unreached interiors across the vast woodlands of South western, Nigeria , and beyond.",
+      "Aired across major cities in various states",
+      "We’ve been bringing fresh topics of discourse critical to women health every week, in the most digestible bits of vital information. We intend expanding our frontiers by being on the airwaves of as many radio stations as possible to penetrate the hinterlands, and boost our spread. We wish, with more resources to have this program, as well as the other programs aired in other languages to spread to the other 5 regions in Nigeria, and across the African continent."
+    ],
+    "impact": [
+      "Our Impact",
+      "We’ve indeed made women health consciousness the new trend in a society where dangerous myths and superstition hold sway to the detriment of thousands of women, while verifiable health information are inaccessible to the vast majority.",
+      "Our Reach",
+      "Wundia has made disciples of the teeming thousands of listeners who follow our programs week in, week out, and call in to ask questions and clarify areas of interest to their health.",
+      "Our Listeners",
+      "Our listeners (male and female alike) turned advocates, continue to promote positive societal behavioural change with new information from the Wundia platform, -a wheel of change in fact and indeed."
+    ],
+    "schedule": [
+      "Wundia currently airs 5:00PM (WAT) every Tuesday",
+      "Previously, Wundia was live on Uniq FM and OSBC Radio, reaching and enlightening thousands of women on issues pertaining to their health."
+    ],
+    "image": "/images/legacy/home-wundia.png",
+    "station": "/images/legacy/wundia-station.png",
+    "gallery": [
+      "/images/legacy/wundia-gallery-1.jpg",
+      "/images/legacy/wundia-gallery-2.jpg",
+      "/images/legacy/wundia-gallery-3.jpg"
+    ]
+  },
+  "support": {
+    "title": "Support Women's Health and Empowerment",
+    "description": "Gynix Afrika is dedicated to improving the health and well-being of women and girls across Africa. By providing essential health services, education, and support, we empower women and girls to reach their full potential.",
+    "contactIntro": "If you have any more questions about donations, our programs and outreach activities, please take a moment to complete the form I've included below and our team will get in touch with you.",
+    "donation": {
+      "bankName": "FCMB",
+      "accountNumber": "2001328098",
+      "accountName": "Gynix Afrika LTD/GTE",
+      "currency": "NGN and USD",
+      "checkoutUrl": "https://pay.squadco.com/link/WNDTCV"
+    }
+  },
+  "footer": {
+    "description": "Empowering African women through innovative health solutions...",
+    "address": "89 Adetola St, Surulere, Lagos",
+    "telephone": "Call us : (+234) 803 351 7346",
+    "email": "hello@gynixafrika.com",
+    "social": [
+      {
+        "href": "https://www.facebook.com/profile.php?id=100089262081484&mibextid=LQQJ4d",
+        "label": "Facebook"
+      },
+      {
+        "href": "https://instagram.com/gynixafrika?igshid=YmMyMTA2M2Y=",
+        "label": "Instagram"
+      },
+      {
+        "href": "https://www.linkedin.com/company/gynix-afrika/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://twitter.com/GynixAfrika",
+        "label": "X"
+      }
+    ]
+  }
+}
