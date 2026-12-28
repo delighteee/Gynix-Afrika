@@ -6,8 +6,9 @@ import legacy from '@/lib/legacy-site-content.json'
 import Link from 'next/link'
 import { ArrowUpRight, BookOpen, HandHeart, HeartPulse } from 'lucide-react'
 import { Faq } from '@/components/faq'
+import { LandingCards } from '@/components/landing-cards'
 import { Action, ScrollLink, SupportFeature, Testimonials, WundiaFeature } from '@/components/site-ui'
-import { outreach } from '@/lib/site'
+import { landingFieldPhotos, landingImpact, landingProgrammes, landingProjects, landingStories } from '@/lib/landing-content'
 
 export const metadata: Metadata = { alternates: { canonical: '/' }, openGraph: { images: [legacy.branding.social.home] } }
 
@@ -35,12 +36,34 @@ export default function Home() {
         <ScrollLink />
       </section>
 
-      <section className="purpose shell" id="our-work" tabIndex={-1} aria-labelledby="work-title">
-        <div className="purpose-visual"><p className="section-label">{home.mission[0]}</p><LegacyPhoto src={home.burden.image} alt="" /></div>
+      <section className="section shell" aria-labelledby="landing-impact-title">
+        <h2 id="landing-impact-title">Our impact</h2>
+        <p className="landing-section-note">Figures from the original Gynix Afrika site.</p>
+        <dl className="landing-impact">
+          {landingImpact.map(({ label, value }) => (
+            <div key={label}><dt>{label}</dt><dd className="impact-value">{value}</dd></div>
+          ))}
+        </dl>
+      </section>
+
+      <section className="section shell landing-burden" id="our-work" tabIndex={-1} aria-labelledby="burden-title">
+        <div>
+          <p className="section-label">{home.burden.copy[0]}</p>
+          <h2 id="burden-title">Challenging the status quo</h2>
+          <p>Barriers to health information, screening and timely care affect women and girls at every age. Gynix Afrika works with communities and healthcare partners to bring those services closer.</p>
+          <Link className="text-link" href="/about">Read more about us <ArrowUpRight size={16} aria-hidden /></Link>
+        </div>
+        <LegacyPhoto src={home.burden.image} sizes="(max-width: 760px) 100vw, 45vw" />
+      </section>
+
+      <section className="purpose shell" aria-labelledby="work-title">
+        <p className="section-label">{home.mission[0]}</p>
         <div>
           <h2 id="work-title">{home.mission[1]}</h2>
-          <p>{home.mission[3]}</p>
-          <Link className="text-link" href="/about">About Gynix Afrika <ArrowUpRight size={16} aria-hidden /></Link>
+          <div className="detail-grid landing-mission">
+            <div><h3>{home.mission[2]}</h3><p>{home.mission[3]}</p></div>
+            <div><h3>{home.mission[4]}</h3><p>{home.mission[5]}</p></div>
+          </div>
         </div>
       </section>
 
@@ -57,6 +80,14 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="section shell" aria-labelledby="landing-programmes-title">
+        <div className="landing-section-heading">
+          <h2 id="landing-programmes-title">Our programmes</h2>
+          <Action href="/programs" variant="outline">All programmes</Action>
+        </div>
+        <LandingCards cards={landingProgrammes} columns={2} />
       </section>
 
       <div className="shell"><WundiaFeature /></div>
@@ -81,15 +112,26 @@ export default function Home() {
         />
       </section>
 
-      <section className="section shell story-feature" aria-labelledby="story-title">
-        <div>
-          <p className="section-label">Our Projects</p>
-          <h2 id="story-title">Adolescent Girls Outreach in Ijebu Ijesa Land</h2>
-          <p>{outreach.description}</p>
-          <Link className="text-link" href="/Project/International-Day-of-the-Girl-Child-Obokun-Girls-Boot-camp">Obokun Girls’ Boot Camp <ArrowUpRight size={17} aria-hidden /></Link>
-          <Link className="text-link" href={outreach.href}>Read the outreach story <ArrowUpRight aria-hidden size={17} /></Link>
+      <section className="section shell" aria-labelledby="landing-projects-title">
+        <h2 id="landing-projects-title" className="landing-section-heading">Our projects</h2>
+        <LandingCards cards={landingProjects} />
+      </section>
+
+      <section className="section shell" aria-labelledby="landing-field-title">
+        <h2 id="landing-field-title" className="landing-section-heading">From the field</h2>
+        <div className="landing-field-photos">
+          {landingFieldPhotos.map(({ src, alt }) => (
+            <LegacyPhoto key={src} src={src} alt={alt} sizes="(max-width: 760px) 50vw, 25vw" />
+          ))}
         </div>
-        <Action href="/blog" variant="outline">Read our stories</Action>
+      </section>
+
+      <section className="section shell" aria-labelledby="landing-stories-title">
+        <div className="landing-section-heading">
+          <h2 id="landing-stories-title">Read our stories</h2>
+          <Action href="/blog" variant="outline">Visit the blog</Action>
+        </div>
+        <LandingCards cards={landingStories} />
       </section>
 
       <Testimonials />

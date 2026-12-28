@@ -86,7 +86,7 @@ button { cursor: pointer; }
 .purpose { display: grid; grid-template-columns: 1fr 2.15fr; align-items: start; gap: 2rem; padding-block: clamp(3.2rem, 7vw, 6rem); border-top: 1px solid var(--rule); }
 .purpose .section-label { margin-top: .6rem; }
 .purpose h2 { max-width: 18ch; }
-.purpose p:not(.section-label), .story-feature p:not(.section-label) { max-width: 46ch; color: var(--muted); margin-block: 1rem 1.45rem; }
+.purpose p:not(.section-label) { max-width: 46ch; color: var(--muted); margin-top: .65rem; }
 .text-link { display: inline-flex; width: fit-content; align-items: center; gap: .4rem; color: var(--rust); font-weight: 700; border-bottom: 1px solid currentColor; padding-bottom: .15rem; }
 .pillars { padding-bottom: clamp(4.5rem, 8vw, 7rem); }
 .pillars h2 { margin-bottom: 1.65rem; }
@@ -110,7 +110,6 @@ button { cursor: pointer; }
 .fellowship-copy p:not(.section-label) { max-width: 45ch; color: var(--muted); margin-bottom: 1.35rem; }
 .fellowship-photo { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
 .pillar-intro { color: var(--muted); margin: -.6rem 0 1.45rem; }
-.purpose-visual img { width: min(100%, 220px); height: auto; margin-top: 1rem; }
 .legacy-detail-photo { width: 100%; height: auto; max-height: 330px; object-fit: contain; object-position: left; margin: 0 0 1.15rem; }
 .founder-photo { max-height: 280px; }
 .legacy-photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 1rem; margin-top: 1.25rem; }
@@ -123,10 +122,24 @@ button { cursor: pointer; }
 .footer-grid address { font-style: normal; font-size: .92rem; overflow-wrap: anywhere; }
 .inquiry address { font-style: normal; }
 .inquiry address .text-link { margin-top: .25rem; }
-.story-feature { border-bottom: 1px solid var(--rule); padding-bottom: 2.5rem; display: flex; align-items: end; justify-content: space-between; gap: 2rem; }
-.story-feature h2 { margin-top: .45rem; max-width: 19ch; }
-.story-feature .action { flex-shrink: 0; }
+.landing-section-note { color: var(--muted); margin-top: .55rem; }
+.landing-impact { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 1.2rem; border-block: 1px solid var(--rule); padding-block: 1.1rem; }
+.landing-impact div { display: flex; flex-direction: column-reverse; gap: .35rem; }
+.landing-impact dt { color: var(--muted); }
+.landing-burden { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(1.25rem, 5vw, 5rem); align-items: center; }
+.landing-burden h2 { margin-block: .35rem .8rem; }
+.landing-burden p:not(.section-label) { color: var(--muted); max-width: 51ch; margin-bottom: 1rem; }
+.landing-burden img { width: 100%; height: auto; max-height: 460px; object-fit: contain; }
+.landing-mission { margin-top: 1.4rem; }
+.landing-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
+.landing-section-heading .action { flex-shrink: 0; }
+.landing-field-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; }
+.landing-field-photos img { width: 100%; aspect-ratio: 1.25; height: auto; object-fit: cover; border-radius: .5rem; }
 .faq-section { display: grid; grid-template-columns: .78fr 1.22fr; gap: clamp(1.2rem, 6vw, 6rem); }
+.faq-section { padding: clamp(1.25rem, 4vw, 3.5rem); border-radius: .5rem; color: var(--paper); background: var(--ink) url('/images/legacy/landing/faq-background.png') center / cover no-repeat; }
+.faq-section .faq, .faq-section .faq-item { border-color: #fff8ef55; }
+.faq-section .faq-content, .faq-section .faq-content a, .faq-section .faq-trigger svg { color: var(--peach); }
+.faq-section :focus-visible { outline-color: var(--peach); }
 .faq-section h2 { max-width: 12ch; }
 .faq { border-top: 1px solid var(--rule); }
 .faq-item { border-bottom: 1px solid var(--rule); }
@@ -178,6 +191,9 @@ button { cursor: pointer; }
 .post-card div { padding: 1.5rem; }
 .post-card h2 { font-size: 2rem; margin-block: .5rem; }
 .post-card p:not(.section-label) { color: var(--muted); }
+.landing-cards-paired { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landing-card h3 { margin-block: .35rem .5rem; font: 400 clamp(1.5rem, 2.5vw, 2.1rem)/1.1 var(--display); }
+.landing-card a:hover h3 { text-decoration: underline; }
 .article-head .text-link { margin-bottom: 1rem; }
 .article-head .post-meta { font-size: .95rem; }
 .article-cover { width: min(100%, 960px); height: auto; display: block; margin: 2rem auto; }
@@ -230,17 +246,18 @@ button { cursor: pointer; }
   .page-intro h1 { font-size: clamp(2.45rem, 9vw, 5rem); overflow-wrap: anywhere; }
   .hero-media { height: clamp(300px, 99vw, 530px); min-height: 0; }
   .hero-description { margin-block: 1.1rem 1.35rem; }
-  .purpose, .faq-section, .detail-grid { grid-template-columns: 1fr; gap: 1.1rem; }
+  .purpose, .landing-burden, .faq-section, .detail-grid { grid-template-columns: 1fr; gap: 1.1rem; }
   .pillar-grid { grid-template-columns: 1fr; }
   .pillar + .pillar { border-left: 0; border-top: 1px solid var(--rule); }
   .pillar-icon { margin-bottom: 1.15rem; }
   .wundia-feature, .fellowship-feature { grid-template-columns: 1fr; }
   .fellowship-photo { height: auto; min-height: 0; }
   .wundia-feature-image { max-height: 340px; }
-  .story-feature { align-items: start; flex-direction: column; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .footer-grid > div { grid-column: 1 / -1; }
   .article-grid { grid-template-columns: 1fr; }
+  .landing-impact, .landing-field-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-section-heading { align-items: start; flex-direction: column; }
 }
 
 @media (max-width: 370px) {

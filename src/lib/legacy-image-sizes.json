@@ -98,5 +98,29 @@
   "/images/legacy/wundia-station.png": {
     "width": 240,
     "height": 234
+  },
+  "/images/legacy/landing/antenatal-outreach.jpg": {
+    "width": 2400,
+    "height": 1600
+  },
+  "/images/legacy/landing/community-event.jpg": {
+    "width": 2048,
+    "height": 1366
+  },
+  "/images/legacy/landing/cryptic-pregnancies.png": {
+    "width": 940,
+    "height": 788
+  },
+  "/images/legacy/landing/dear-ladies.png": {
+    "width": 940,
+    "height": 788
+  },
+  "/images/legacy/landing/hypertension.png": {
+    "width": 940,
+    "height": 788
+  },
+  "/images/legacy/landing/obokun.jpg": {
+    "width": 2400,
+    "height": 1600
   }
 }
