@@ -5,6 +5,7 @@ import { postgresAdapter } from '@payloadcms/db-postgres'
 import { sqliteAdapter } from '@payloadcms/db-sqlite'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import { s3Storage } from '@payloadcms/storage-s3'
+import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { buildConfig } from 'payload'
 import sharp from 'sharp'
 import { Media } from './collections/Media'
@@ -15,6 +16,7 @@ const baseDir = path.dirname(fileURLToPath(import.meta.url))
 const databaseUrl = process.env.DATABASE_URL
 const bucket = process.env.S3_BUCKET
 const region = process.env.S3_REGION
+const blobToken = process.env.BLOB_READ_WRITE_TOKEN
 const siteUrl = process.env.SITE_URL
 
 if (!databaseUrl) mkdirSync('.data', { recursive: true })
@@ -38,6 +40,8 @@ export default buildConfig({
   db: databaseUrl
     ? postgresAdapter({ pool: { connectionString: databaseUrl }, push: false, migrationDir: path.resolve('src/migrations/postgres') })
     : sqliteAdapter({ client: { url: 'file:.data/gynix.sqlite' }, push: false, migrationDir: path.resolve('src/migrations/sqlite') }),
-  plugins: bucket && region ? [s3Storage({ collections: { media: true }, bucket, config: { region } })] : [],
+  plugins: bucket && region
+    ? [s3Storage({ collections: { media: true }, bucket, config: { region } })]
+    : [vercelBlobStorage({ collections: { media: { disablePayloadAccessControl: true } }, token: blobToken })],
   typescript: { outputFile: path.resolve(baseDir, 'payload-types.ts') },
 })
