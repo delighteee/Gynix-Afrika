@@ -7,7 +7,12 @@ import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 type VideoSlide = { kind: 'video'; src: string; poster: string; alt: string }
 export type HeroSlide = { kind: 'photo'; src: string; alt: string } | VideoSlide
 
-function HeroVideo({ clip, visible, playing }: { clip: VideoSlide; visible: boolean; playing: boolean }) {
+function HeroVideo({ clip, visible, playing, next }: {
+  clip: VideoSlide
+  visible: boolean
+  playing: boolean
+  next: boolean
+}) {
   const videoRef = useRef<HTMLVideoElement>(null)
 
   useEffect(() => {
@@ -48,7 +53,7 @@ function HeroVideo({ clip, visible, playing }: { clip: VideoSlide; visible: bool
   return (
     <video
       ref={videoRef}
-      poster={visible ? clip.poster : undefined}
+      poster={visible || next ? clip.poster : undefined}
       muted
       playsInline
       preload="none"
@@ -67,6 +72,7 @@ export function HeroCarousel({ slides }: { slides: readonly HeroSlide[] }) {
   const count = slides.length
   const rotating = count > 1 && !paused && !hovered && !focused
   const slideInterval = slides[index]?.kind === 'video' ? 6000 : 2000
+  const nextIndex = count > 1 ? (index + 1) % count : -1
 
   const move = useCallback((step: number) => {
     setSlide(({ index }) => ({
@@ -110,14 +116,19 @@ export function HeroCarousel({ slides }: { slides: readonly HeroSlide[] }) {
           aria-hidden={position !== index}
         >
           {media.kind === 'video' ? (
-            <HeroVideo clip={media} visible={position === index || position === previous} playing={position === index && !paused} />
+            <HeroVideo
+              clip={media}
+              visible={position === index || position === previous}
+              playing={position === index && !paused}
+              next={position === nextIndex}
+            />
           ) : (
             <Image
               src={media.src}
               alt={media.alt}
               fill
               preload={position === 0}
-              loading={position === 0 ? undefined : position === index || position === (index + 1) % count ? 'eager' : 'lazy'}
+              loading={position === 0 ? undefined : position === index || position === nextIndex ? 'eager' : 'lazy'}
               sizes="(max-width: 760px) 100vw, 50vw"
             />
           )}

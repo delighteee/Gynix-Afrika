@@ -64,15 +64,18 @@ export function SupportFeature() {
 export function Testimonials() {
   if (!testimonials.length) return null
   return (
-    <section className="section shell" aria-labelledby="testimonials-title">
-      <h2 id="testimonials-title">Don’t take our word for it.</h2>
-      <div className="detail-grid">
-        {testimonials.map(({ quote, attribution }) => (
-          <figure className="detail" key={quote}>
-            <blockquote>“{quote}”</blockquote>
-            <figcaption>{attribution} <span>Beneficiary</span></figcaption>
-          </figure>
-        ))}
+    <section className="section testimonials" aria-labelledby="testimonials-title">
+      <div className="shell">
+        <h2 id="testimonials-title">Don’t take our word for it.</h2>
+        <ul className="testimonials-grid" role="list">
+          {testimonials.map(({ quote, attribution }) => (
+            <li key={attribution}>
+              <h3>{attribution}</h3>
+              <p className="testimonial-role">Beneficiary</p>
+              <blockquote>“{quote}”</blockquote>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )
