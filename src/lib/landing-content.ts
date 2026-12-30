@@ -1,5 +1,12 @@
 import { outreach, programs } from './site'
 
+export const landingHeroVideos = [
+  { kind: 'video', src: '/videos/hero/community-procession.mp4', poster: '/videos/hero/community-procession.webp', alt: 'Students walking together during an outdoor procession' },
+  { kind: 'video', src: '/videos/hero/school-applause.mp4', poster: '/videos/hero/school-applause.webp', alt: 'Students applauding during an indoor session' },
+  { kind: 'video', src: '/videos/hero/outdoor-assembly.mp4', poster: '/videos/hero/outdoor-assembly.webp', alt: 'Students gathering in rows outdoors' },
+  { kind: 'video', src: '/videos/hero/school-session.mp4', poster: '/videos/hero/school-session.webp', alt: 'A presenter speaking to students in a school hall' },
+] as const
+
 const photo = {
   obokun: '/images/legacy/landing/obokun.jpg',
   ijebu: '/images/legacy/home-outreach-2.jpg',
