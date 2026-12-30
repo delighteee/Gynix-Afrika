@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function Programs() {
   return (
     <>
-      <PageIntro title="Our programs" description="We work across different stages of life, from health education for adolescent girls to screening and support for women in their communities." />
+      <PageIntro title="Our programs" description="We work across different stages of life, from health education for adolescent girls to screening and support for women in their communities." compactTitle />
       <section className="shell section section-stack" aria-label="Program families">
         <nav className="program-jumps" aria-label="Jump to a program">
           {programs.map(({ id, title }) => <a href={`#${id}`} key={id}>{title}</a>)}

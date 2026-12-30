@@ -65,7 +65,7 @@ export default async function Blog({ searchParams }: Props) {
 
   return (
     <>
-      <PageIntro title={category ? `${category} archive` : 'Gynix Afrika Blog'} />
+      <PageIntro title={category ? `${category} archive` : 'Gynix Afrika Blog'} compactTitle />
       <section className="section shell section-stack" aria-label="Posts">
         {category && <Link className="text-link" href="/blog">View the full blog</Link>}
         <nav className="filters" aria-label="Filter posts">

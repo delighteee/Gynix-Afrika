@@ -18,11 +18,14 @@ const pillars = [
   { icon: HandHeart, href: '/programs#maternal-health' },
 ]
 const { home } = legacy
-const heroSlides = home.hero.images.flatMap<HeroSlide>((src, index) => {
-  const photo: HeroSlide = { kind: 'photo', src, alt: 'Women and girls featured by Gynix Afrika' }
-  const video = landingHeroVideos[index]
-  return video ? [video, photo] : [photo]
-})
+const heroSlides: HeroSlide[] = [
+  ...landingHeroVideos,
+  ...home.hero.images.map<HeroSlide>((src) => ({
+    kind: 'photo',
+    src,
+    alt: 'Women and girls featured by Gynix Afrika',
+  })),
+]
 
 export default function Home() {
   return (
@@ -50,7 +53,6 @@ export default function Home() {
 
       <section className="section shell" aria-labelledby="landing-impact-title">
         <h2 id="landing-impact-title">Our impact</h2>
-        <p className="landing-section-note">Figures from the original Gynix Afrika site.</p>
         <dl className="landing-impact">
           {landingImpact.map(({ label, value }) => (
             <div key={label}><dt>{label}</dt><dd className="impact-value">{value}</dd></div>

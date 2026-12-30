@@ -25,7 +25,7 @@ export default async function Support({ searchParams }: {
 
   return (
     <>
-      <PageIntro title={legacy.support.title} description={legacy.support.description} />
+      <PageIntro title={legacy.support.title} description={legacy.support.description} compactTitle />
 
       <section className="shell section" id="donate" tabIndex={-1} aria-labelledby="donation-title">
         <h2 id="donation-title">Donate</h2>

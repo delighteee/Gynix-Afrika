@@ -66,7 +66,7 @@ export function HeroCarousel({ slides }: { slides: readonly HeroSlide[] }) {
   const { index, previous, direction } = slide
   const count = slides.length
   const rotating = count > 1 && !paused && !hovered && !focused
-  const slideInterval = slides[index]?.kind === 'video' ? 6000 : 5000
+  const slideInterval = slides[index]?.kind === 'video' ? 6000 : 2000
 
   const move = useCallback((step: number) => {
     setSlide(({ index }) => ({

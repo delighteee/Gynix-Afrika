@@ -1,4 +1,5 @@
 import { outreach, programs } from './site'
+import legacy from './legacy-site-content.json'
 
 export const landingHeroVideos = [
   { kind: 'video', src: '/videos/hero/community-procession.mp4', poster: '/videos/hero/community-procession.webp', alt: 'Students walking together during an outdoor procession' },
@@ -15,8 +16,10 @@ const photo = {
   antenatal: '/images/legacy/landing/antenatal-outreach.jpg',
 }
 
+const [experienceYears, experienceLabel] = legacy.about.impact
+
 export const landingImpact = [
-  { value: '2022', label: 'Year founded' },
+  { value: experienceYears, label: experienceLabel },
   { value: '10,000+', label: 'Women reached' },
   { value: '1,000+', label: 'Girls at Obokun boot camp' },
   { value: '20+', label: 'Team members' },

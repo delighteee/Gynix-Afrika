@@ -60,7 +60,7 @@ button { cursor: pointer; }
 .menu-sheet nav a { display: flex; align-items: center; justify-content: space-between; padding: .85rem .12rem; border-bottom: 1px solid var(--rule); font: 1.9rem/1.3 var(--display); }
 .menu-sheet nav a[aria-current] { color: var(--rust); }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: clamp(36rem, 46vw, 48rem); background: linear-gradient(145deg, #582d23, var(--ink) 65%); color: var(--paper); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: clamp(36rem, 46vw, 48rem); background: var(--ink); color: var(--paper); }
 .hero-copy { align-self: center; padding: clamp(3rem, 6vw, 6.25rem) clamp(2rem, 4.5vw, 5.25rem) clamp(3rem, 6vw, 6.25rem) max(56px, calc((100vw - 1384px) / 2)); animation: hero-copy-in .7s .08s cubic-bezier(.2,.75,.3,1) both; }
 .section-label { font-weight: 700; font-size: .89rem; color: var(--rust); }
 .hero-kicker { display: flex; gap: .65rem; align-items: center; margin-bottom: 1.25rem; color: var(--peach); font-size: .89rem; font-weight: 700; }
@@ -131,7 +131,6 @@ button { cursor: pointer; }
 .footer-grid address { font-style: normal; font-size: .92rem; overflow-wrap: anywhere; }
 .inquiry address { font-style: normal; }
 .inquiry address .text-link { margin-top: .25rem; }
-.landing-section-note { color: var(--muted); margin-top: .55rem; }
 .landing-impact { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 1.2rem; border-block: 1px solid var(--rule); padding-block: 1.1rem; }
 .landing-impact div { display: flex; flex-direction: column-reverse; gap: .35rem; }
 .landing-impact dt { color: var(--muted); }
@@ -186,6 +185,7 @@ button { cursor: pointer; }
 
 .page-intro { background: var(--wash); padding-block: clamp(3.2rem, 8vw, 7rem); }
 .page-intro h1 { --title-size: clamp(3.5rem, 8.7vw, 8rem); max-width: 17ch; }
+.page-intro[data-compact-title] h1 { font-size: calc(var(--title-size) * var(--title-scale) * .7); }
 .page-intro p { margin-top: 1.25rem; max-width: 53ch; color: var(--muted); font-size: clamp(1rem, 2vw, 1.28rem); }
 .page-intro .actions { margin-top: 1.5rem; }
 .section-stack { display: grid; gap: 2.25rem; }

@@ -16,7 +16,7 @@ export default function About() {
 
   return (
     <>
-      <PageIntro title={about.intro[0]} description={about.intro[1]} />
+      <PageIntro title={about.intro[0]} description={about.intro[1]} compactTitle />
       <section className="shell section detail-grid" aria-label="Mission and vision">
         <div className="detail"><h2>{home.mission[2]}</h2><p>{home.mission[3]}</p></div>
         <div className="detail"><h2>{home.mission[4]}</h2><p>{home.mission[5]}</p></div>
@@ -35,7 +35,6 @@ export default function About() {
       </section>
       <section className="section shell" aria-labelledby="impact-title">
         <h2 id="impact-title">Our impact</h2>
-        <p className="section-label">Figures from the original Gynix Afrika site</p>
         <dl className="detail-grid legacy-impact">
           {impactFigures.map(({ label, value }) => (
             <div className="detail" key={label}><dt>{label}</dt><dd className="impact-value">{value}</dd></div>

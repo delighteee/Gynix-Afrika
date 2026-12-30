@@ -16,9 +16,14 @@ export function Action({ href, children, variant = 'solid' }: {
     : <Link href={href} className={className}>{children}<ArrowUpRight size={17} aria-hidden /></Link>
 }
 
-export function PageIntro({ title, description, children }: { title: string; description?: string; children?: ReactNode }) {
+export function PageIntro({ title, description, children, compactTitle }: {
+  title: string
+  description?: string
+  children?: ReactNode
+  compactTitle?: boolean
+}) {
   return (
-    <header className="page-intro">
+    <header className="page-intro" data-compact-title={compactTitle ? '' : undefined}>
       <div className="shell">
         <h1>{title}</h1>
         {description && <p>{description}</p>}
