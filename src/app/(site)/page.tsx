@@ -94,7 +94,6 @@ export default function Home() {
 
       <section className="section shell fellowship-feature" id="whale-fellowship" aria-labelledby="fellowship-title">
         <div className="fellowship-copy">
-          <p className="section-label">A Gynix Afrika programme</p>
           <h2 id="fellowship-title">WHALE Fellowship</h2>
           <p>A six-month programme for people who want to advance women’s health through applied research, advocacy and community fieldwork.</p>
           <div className="actions">
