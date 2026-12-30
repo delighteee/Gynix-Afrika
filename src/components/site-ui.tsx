@@ -1,5 +1,5 @@
 import { LegacyPhoto } from '@/components/legacy-photo'
-import { ArrowDown, ArrowUpRight, Radio } from 'lucide-react'
+import { ArrowUpRight, Radio } from 'lucide-react'
 import Link from 'next/link'
 import legacy from '@/lib/legacy-site-content.json'
 import type { ReactNode } from 'react'
@@ -54,10 +54,6 @@ export function SupportFeature() {
       </div>
     </section>
   )
-}
-
-export function ScrollLink() {
-  return <a className="scroll-link" href="#our-work"><span><ArrowDown aria-hidden size={17} /></span> Discover our work</a>
 }
 
 export function Testimonials() {

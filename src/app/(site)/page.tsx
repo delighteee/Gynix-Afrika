@@ -1,14 +1,14 @@
 import { LegacyPhoto } from '@/components/legacy-photo'
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { HeroPhotos } from '@/components/legacy-photos'
+import { HeroCarousel, type HeroSlide } from '@/components/hero-carousel'
 import legacy from '@/lib/legacy-site-content.json'
 import Link from 'next/link'
-import { ArrowUpRight, BookOpen, HandHeart, HeartPulse } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, BookOpen, HandHeart, HeartPulse } from 'lucide-react'
 import { Faq } from '@/components/faq'
 import { LandingCards } from '@/components/landing-cards'
-import { Action, ScrollLink, SupportFeature, Testimonials, WundiaFeature } from '@/components/site-ui'
-import { landingFieldPhotos, landingImpact, landingProgrammes, landingProjects, landingStories } from '@/lib/landing-content'
+import { Action, SupportFeature, Testimonials, WundiaFeature } from '@/components/site-ui'
+import { landingFieldPhotos, landingHeroVideos, landingImpact, landingProgrammes, landingProjects, landingStories } from '@/lib/landing-content'
 
 export const metadata: Metadata = { alternates: { canonical: '/' }, openGraph: { images: [legacy.branding.social.home] } }
 
@@ -18,22 +18,34 @@ const pillars = [
   { icon: HandHeart, href: '/programs#maternal-health' },
 ]
 const { home } = legacy
+const heroSlides = home.hero.images.flatMap<HeroSlide>((src, index) => {
+  const photo: HeroSlide = { kind: 'photo', src, alt: 'Women and girls featured by Gynix Afrika' }
+  const video = landingHeroVideos[index]
+  return video ? [video, photo] : [photo]
+})
 
 export default function Home() {
   return (
     <>
-      <section className="hero shell" aria-labelledby="home-title">
+      <section className="hero" aria-labelledby="home-title">
         <div className="hero-copy">
           <p className="hero-kicker"><span /> {home.hero.kicker}</p>
           <h1 id="home-title">{home.hero.title}</h1>
           <p className="hero-description">{home.hero.description}</p>
           <div className="actions">
-            <Action href="/programs">Explore our programs</Action>
+            <Action href="/programs" variant="light">Explore our programs</Action>
             <Action href="/support" variant="outline">Support us</Action>
           </div>
+          <a className="hero-work-link" href="#our-work">
+            <span className="hero-work-photos" aria-hidden="true">
+              {landingFieldPhotos.slice(0, 3).map(({ src }) => (
+                <LegacyPhoto key={src} src={src} sizes="56px" />
+              ))}
+            </span>
+            <span>Discover our work <ArrowDown size={17} aria-hidden /></span>
+          </a>
         </div>
-        <HeroPhotos photos={home.hero.images} />
-        <ScrollLink />
+        <HeroCarousel slides={heroSlides} />
       </section>
 
       <section className="section shell" aria-labelledby="landing-impact-title">
